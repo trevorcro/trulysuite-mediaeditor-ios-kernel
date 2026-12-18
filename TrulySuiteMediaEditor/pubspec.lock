@@ -873,6 +873,13 @@ packages:
       relative: true
     source: path
     version: "0.1.0"
+  truly_device_transcriber:
+    dependency: "direct main"
+    description:
+      path: "../packages/truly_device_transcriber"
+      relative: true
+    source: path
+    version: "0.1.0"
   truly_embedded_words:
     dependency: transitive
     description:
@@ -905,6 +912,13 @@ packages:
     dependency: "direct main"
     description:
       path: "../packages/truly_photo_editor"
+      relative: true
+    source: path
+    version: "0.1.0"
+  truly_share_receive:
+    dependency: "direct main"
+    description:
+      path: "../packages/truly_share_receive"
       relative: true
     source: path
     version: "0.1.0"

@@ -26,6 +26,11 @@ dependencies:
   # The FFmpeg work the editors need (TrulyFfmpeg.connect).
   truly_ffmpeg:
     path: ../packages/truly_ffmpeg
+  # The sound editor's captioned video and Transcribe (2026-12-18): the
+  # phone's own recogniser only (PhoneTranscriber), no Whisper model in this
+  # app, no permission.
+  truly_device_transcriber:
+    path: ../packages/truly_device_transcriber
   truly_media:
     path: ../packages/truly_media
   truly_ui:
@@ -33,6 +38,9 @@ dependencies:
   # The Permissions card in settings (the user asked, 2026-10-27).
   truly_permissions:
     path: ../packages/truly_permissions
+  # Videos, sounds and pictures shared to it from other apps (2026-12-18).
+  truly_share_receive:
+    path: ../packages/truly_share_receive
   # Android's own picker for a photo or a video (no photo permission), and
   # a file for a sound.
   image_picker: ^1.2.0
